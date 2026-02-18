@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My Shopping Cart</h1>
+
+  <div class="cart">
+
+    <!-- Item 1 -->
+    <div class="item">
+      <h3>Product 1</h3>
+      <p class="price">100</p>
+
+      <div class="controls">
+        <button class="minus">-</button>
+        <span class="quantity">1</span>
+        <button class="plus">+</button>
+      </div>
+
+      <button class="delete">Delete</button>
+      <button class="like">❤</button>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="item">
+      <h3>Product 2</h3>
+      <p class="price">200</p>
+
+      <div class="controls">
+        <button class="minus">-</button>
+        <span class="quantity">1</span>
+        <button class="plus">+</button>
+      </div>
+
+      <button class="delete">Delete</button>
+      <button class="like">❤</button>
+    </div>
+
+  </div>
+
+  <h2>Total: $<span id="total">300</span></h2>
+
+  <script src="script.js"></script>
+</body>
+</html>
